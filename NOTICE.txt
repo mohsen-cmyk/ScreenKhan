@@ -1,0 +1,12 @@
+Screen Khan — اسکرین خوان
+Version 2.5 for Windows x64
+GPL v3. See LICENSE.txt and the third-party notices in Licenses.
+
+Original source and attribution
+Copyright 2007–2026 ShareX Team.
+https://github.com/ShareX/ShareX/tree/v22.5.0
+
+Modified 2026-12-19 for Screen Khan. Independent project, assemblies, branding, storage,
+startup, local IPC and application version. Upstream app updates disabled. File associations
+are opt-in. This unofficial build includes a supplied logo and local FFmpeg distribution.
+Build with build.ps1 from the workspace root using the SDK in sdk and dependencies in vendor.
