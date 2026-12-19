@@ -12,3 +12,18 @@ Download the Chrome ZIP, extract it, open chrome://extensions, turn on Developer
 
 ## macOS
 The macOS preview for macOS 13+ is a separate menu bar utility. It supports screenshots, local text recognition and MOV recording. It is not notarized and Gatekeeper may prevent launch. The Chrome and macOS editions do not include all Windows tools.
+
+## Recording
+Use Shift + Print Screen, select the area, and confirm your recording options. Press the shortcut again to finish. System sound and microphone are separate controls. The native recorder uses the Windows media platform. Select FFmpeg in task settings if your hardware encoder is unavailable.
+
+## Scrolling capture
+Open Capture → Scrolling capture. Choose the scrollable window and start capture with the page positioned at the top. Check the stitched preview before saving.
+
+## Image effects
+Open Tools → Image effects and select an image. Add effects in order, preview the result and save a copy. Use a preset to repeat the same steps on other captures.
+
+## Custom uploaders
+Open Custom uploader settings to configure your own endpoint. Test with a non-sensitive sample and check the destination before enabling an automatic upload task. Provider credentials are not included. Some OAuth integrations require a separately registered client and local callback setup and have not been verified.
+
+## Background removal
+Open Tools → Background remover and select a local image. Check the transparent preview and export to PNG to retain transparency. Model availability depends on the local installation.
