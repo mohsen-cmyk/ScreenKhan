@@ -10,3 +10,9 @@ Modified 2026-12-19 for Screen Khan. Independent project, assemblies, branding, 
 startup, local IPC and application version. Upstream app updates disabled. File associations
 are opt-in. This unofficial build includes a supplied logo and local FFmpeg distribution.
 Build with build.ps1 from the workspace root using the SDK in sdk and dependencies in vendor.
+
+FFmpeg
+ffmpeg.exe is an unmodified build of FFmpeg n9.0.2-982-g836df4e858 (26 November 2026), GPL v3.
+It is a separate program that Screen Khan starts. Licence: Licenses/FFmpeg_license.txt
+Source: https://github.com/FFmpeg/FFmpeg/tree/836df4e85894b757debe268f84ffc08c57623a73
+Build scripts, with the sources of the libraries inside it: https://github.com/BtbN/FFmpeg-Builds/tree/d05871a37b5fc80e00714c708edec35c7b9ebfb0
